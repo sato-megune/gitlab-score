@@ -11,7 +11,7 @@ double average(int scores[], int n)
     for (i = 0; i < n; i++) {
         sum += scores[i];
     }
-    return sum / n;
+    return sum / (double)n;   /* 显式转换分母，避免整型除法 */
 }
 
 int max_score(int scores[], int n)
