@@ -3,7 +3,7 @@
 double average(int scores[], int n)
 {
     int i;
-    int sum = 0;
+    double sum = 0.0;
 
     if (n <= 0) {
         return 0.0;
@@ -11,7 +11,7 @@ double average(int scores[], int n)
     for (i = 0; i < n; i++) {
         sum += scores[i];
     }
-    return (double)sum / n;
+    return sum / n;
 }
 
 int max_score(int scores[], int n)
