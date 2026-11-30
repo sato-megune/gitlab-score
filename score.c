@@ -30,3 +30,20 @@ int max_score(int scores[], int n)
     }
     return max;
 }
+
+int min_score(int scores[], int n)
+{
+    int i;
+    int min;
+
+    if (n <= 0) {
+        return 0;
+    }
+    min = scores[0];
+    for (i = 1; i < n; i++) {
+        if (scores[i] < min) {
+            min = scores[i];
+        }
+    }
+    return min;
+}

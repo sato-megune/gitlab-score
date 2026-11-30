@@ -9,5 +9,6 @@ int main(void)
     printf("count   : %d\n", n);
     printf("average : %.2f\n", average(scores, n));
     printf("max     : %d\n", max_score(scores, n));
+    printf("min     : %d\n", min_score(scores, n));
     return 0;
 }
