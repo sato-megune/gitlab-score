@@ -10,5 +10,6 @@ int main(void)
     printf("average : %.2f\n", average(scores, n));
     printf("max     : %d\n", max_score(scores, n));
     printf("min     : %d\n", min_score(scores, n));
+    printf("median  : %.2f\n", median(scores, n));
     return 0;
 }
