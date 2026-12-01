@@ -28,3 +28,6 @@ gcc main.c score.c -o app.exe
 
 sato-megume
 
+
+## 环境说明
+本项目在 Windows + Git Bash 环境下完成，远程仓库托管于 GitHub。
